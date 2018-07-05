@@ -152,7 +152,7 @@ The `names()` function can be used to obtain attribute names for vector data, or
 
      names(arc.dataset_or_arc.datasetraster)
 
-For rasters, the `dim()` function will output the raster dimensions in an integer vector of the form   `< # of rows, # of columns, # of bands >`.
+For raster data, the `dim()` function will output raster dimensions in an integer vector of the form `< # of rows, # of columns, # of bands >`.
 
      dim(arc.datasetraster)
 
